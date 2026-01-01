@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+.header_section{
+  background-color: #13375E;
+}
+.header_section .navbar .navbar-brand {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 24px;
+}
+.header_section .navbar ul li a {
+  color: #ffffff !important;
+  font-weight: 400;
+  font-size: 18px;
+}
+.navbtns button{
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #ffffff;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.main_section{
+  padding: 30px 0px;
+}
+.main_section textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #13375E;
+  border-radius: 4px;
+  font-size: 16px;
+  box-shadow: none !important;
+}
+.main_section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+.navbar-toggler{
+  border: none !important;
+  box-shadow: none !important;
+}
